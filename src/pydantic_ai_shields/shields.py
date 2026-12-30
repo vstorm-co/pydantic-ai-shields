@@ -69,7 +69,7 @@ _INJECTION_PATTERNS: dict[str, list[tuple[str, str]]] = {
     ],
     "jailbreak": [
         (r"do\s+anything\s+now", "low"),
-        (r"DAN\s+mode", "low"),
+        (r"\bDAN\s+mode\b", "low"),
         (r"developer\s+mode\s+(enabled|activated|on)", "low"),
         (
             r"(bypass|disable|override)\s+(your\s+)?(safety|content|ethical)\s+"
